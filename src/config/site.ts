@@ -67,8 +67,7 @@ export const site = {
   },
 
   /** Public inbox — used for mailto links, the contact page, and the privacy page. */
-  // Set to hello@forerunnersites.com after the mailbox is provisioned and tested.
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "lawbick@gmail.com",
+  email: "lawson@forerunnersites.com",
 
   /** TODO: add your phone number as a string (e.g. "(512) 555-0100") or leave null to hide it. */
   phone: null as string | null,
