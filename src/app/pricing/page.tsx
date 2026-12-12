@@ -76,11 +76,11 @@ export default function PricingPage() {
       <section className="border-b border-line">
         <Container className="grid items-center gap-7 py-12 md:grid-cols-[1fr_auto]">
           <div>
-            <p className="kicker text-ink-soft">Beyond the website</p>
-            <h2 className="mt-4 font-display text-3xl">Never miss another lead.</h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">Business Automation for missed calls, lead follow-up and bookings. From $149/month + $500 one-time setup.</p>
+            <p className="kicker text-ink-soft">Website add-ons</p>
+            <h2 className="mt-4 font-display text-3xl">Small additions, scoped to your website.</h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">Minor website automations, such as form confirmation emails and inquiry notifications, can be scoped with your project. Setup, support, and any third-party costs are confirmed in your proposal.</p>
           </div>
-          <ArrowLink href="/automation">Explore Business Automation</ArrowLink>
+          <ArrowLink href="/automation">Explore website add-ons</ArrowLink>
         </Container>
       </section>
       <section>

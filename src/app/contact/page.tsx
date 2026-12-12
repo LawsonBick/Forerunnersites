@@ -10,7 +10,7 @@ import { webPageSchema } from "@/lib/schema";
 const page = {
   title: "Start a Project",
   description:
-    "Tell Forerunner Sites about your website or business automation needs. Every inquiry gets a personal reply within one business day and a written proposal.",
+    "Tell Forerunner Sites about your website design and development needs. Every inquiry gets a personal reply within one business day and a written proposal.",
   path: "/contact",
 };
 
